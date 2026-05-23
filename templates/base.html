@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>El Recetario Mágico</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #2e1a47 0%, #4a2874 100%);
+            color: #fff3cd;
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1f1033;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 4px solid #f1c40f;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+        h1 {
+            color: #f1c40f;
+            margin: 0;
+            font-size: 2.5em;
+            text-shadow: 0px 0px 12px #f1c40f;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+        .magic-card {
+            background: rgba(255, 255, 255, 0.08);
+            border: 2px solid #f1c40f;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        }
+        a { color: #f39c12; text-decoration: none; font-weight: bold; }
+        a:hover { color: #f1c40f; text-shadow: 0 0 5px #f1c40f; }
+        .btn {
+            background-color: #f1c40f;
+            color: #2e1a47;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn:hover { background-color: #f39c12; transform: scale(1.05); }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>✨ El Recetario Mágico de Corona ✨</h1>
+        <p style="color: #e1b12c; font-style: italic;">"Deja salir las recetas que llevas dentro"</p>
+        <nav><a href="/">🏰 Volver al Castillo (Inicio)</a></nav>
+    </header>
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>
